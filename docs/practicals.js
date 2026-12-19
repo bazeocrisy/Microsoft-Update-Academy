@@ -1559,7 +1559,7 @@ const choices=[
     "id": "enterprise-case-27",
     "lessonIndex": 80,
     "title": "Enterprise case — December 2026 servicing investigation",
-    "description": "At the December 18 review, H reports 26200.10191. S has a verified December 10 standard update and a failed KB5143899 attempt. What belongs in the briefing?",
+    "description": "At the December 18 review, H has a verified active KB5144098 installation at 26200.10191. S has a verified active December 10 standard update and a failed KB5143899 attempt. What belongs in the briefing?",
     "choices": [
       "Retain both IIS results, cite H’s included fixes and investigate S’s failed correction",
       "Reopen both IIS results until the two PCs show identical build revisions",
@@ -2377,7 +2377,7 @@ const calculations = [
     "id": "calc-20",
     "lessonIndex": 20,
     "title": "Audit a build-based detection rule",
-    "description": "A dashboard accepts every 25H2 revision at or above 10251 as proof of the IIS fix and rejects all lower values. Use only the December 10 records below. Count a false positive only when the dashboard says verified but the fix is confirmed absent. Keep unconfirmed installs separate.",
+    "description": "A dashboard accepts every 25H2 revision at or above 10251 as proof of the IIS fix and rejects all lower values. Use the December 10 IIS build mapping taught in M01.L10 (hotpatch KB5143587 revision 10187 / standard KB5143579 revision 10251) and the records below. The lower 10185 and 10248 revisions are prior releases; use only confirmed applicable completion for coverage. Count a false positive only when the dashboard says verified but the fix is confirmed absent. Keep unconfirmed installs separate.",
     "rows": [
       [
         "Hotpatch · 10187",
