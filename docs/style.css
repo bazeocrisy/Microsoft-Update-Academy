@@ -20,3 +20,34 @@
 .diagnostic-code code{font-family:Consolas,"Liberation Mono",monospace;color:inherit;background:none}
 .record-detail,.result{white-space:pre-wrap;overflow-wrap:anywhere}
 @media(max-width:600px){.diagnostic-code pre{font-size:.81rem;padding:12px}.diagnostic-code figcaption{padding:10px 12px}}
+
+/* WCAG 2.2 AA: accessible interaction, reflow, and instructional alternatives. */
+:root{--control-border:#65748a;--focus:#3d267d}
+button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible,textarea:focus-visible,summary:focus-visible,.table-wrap:focus-visible,[tabindex="-1"]:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+:focus-visible{scroll-margin-block:12px}
+.layout>aside{scroll-padding:12px}
+.primary,.secondary,.jump a,.nav-item,.module-card,.record,.link-button,.exam-jump button,summary{min-height:24px}
+.link-button,.jump a{display:inline-flex;align-items:center;max-width:100%}
+.side-foot .link-button{min-height:32px}
+.secondary,.record,.option,.module-card,.jump a,select,textarea,input:not([type=radio]):not([type=checkbox]):not([type=file]),.control input[type=number],.control input[type=text],#reviewer,.brief select{border-color:var(--control-border)}
+.record[aria-pressed=true],.option:has(input:checked),.option.correct,.exam-jump .current,.nav-item[aria-current=page]{border-color:var(--purple)}
+.exam-jump .current,.nav-item[aria-current=page]{box-shadow:inset 0 0 0 2px var(--purple)}
+.table-wrap:focus-visible,.feedback:focus-visible,.result:focus-visible{outline-offset:0}
+.table-wrap{max-width:100%;scrollbar-width:auto}
+.control{min-width:min(100%,145px);max-width:100%}
+.control select,.brief select{min-width:0}
+.visual-transcript{border:1px solid var(--line);border-radius:8px;padding:12px;margin-top:6px;font-size:.95rem}
+.visual-transcript summary{cursor:pointer;color:var(--purple);font-weight:700}
+.visual-transcript p{margin-top:12px;overflow-wrap:anywhere}
+.certificate-name{font-size:2.2rem;font-weight:700;color:var(--purple);overflow-wrap:anywhere;line-height:1.25}
+#termSearch,#reviewer,#student{max-width:100%}
+.paper,.lesson-head,.brief,.nav-item,.module-card,.record,.note,.result{overflow-wrap:anywhere}
+.nav-item:first-child:not(:has(.nav-index)){display:block}
+@media(max-width:750px){.top{position:static;min-height:64px;height:auto;flex-wrap:wrap;gap:8px;padding-block:10px}.top-right{flex-wrap:wrap}.brand{max-width:100%}html{scroll-padding-top:12px}#quiz,#practice,#references,#reading{scroll-margin-top:12px}.layout>aside{scroll-padding:0}}
+@media(max-width:370px){.course-stats{grid-template-columns:1fr}.top-right{justify-content:flex-start}.certificate{padding:20px 12px}.certificate-name{font-size:1.6rem}}
+@media(forced-colors:active){button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible,.table-wrap:focus-visible{outline:3px solid Highlight}.record[aria-pressed=true],.nav-item[aria-current=page],.exam-jump .current,.option:has(input:checked){border:2px solid Highlight}}
+@media print{.certificate-name{color:#17243b}}
+.accessibility-footer{padding:16px 24px;text-align:center;background:white;border-top:1px solid var(--line)}
+@media print{.accessibility-footer{display:none}}
+.nav-item{grid-template-columns:28px minmax(0,1fr) auto}
+.nav-item .done,.module-menu>summary .done{font-size:.72rem}
