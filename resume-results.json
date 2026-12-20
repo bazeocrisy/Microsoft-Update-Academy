@@ -1,0 +1,90 @@
+[
+  {
+    "name": "desktop-chrome",
+    "routeChecks": 0,
+    "axeChecks": 0,
+    "failures": [],
+    "axe": [],
+    "workflow": [
+      "forced History API failure, reload and cross-tab deep-link"
+    ],
+    "errors": []
+  },
+  {
+    "name": "desktop-firefox",
+    "routeChecks": 0,
+    "axeChecks": 0,
+    "failures": [],
+    "axe": [],
+    "workflow": [
+      "forced History API failure, reload and cross-tab deep-link"
+    ],
+    "errors": []
+  },
+  {
+    "name": "android-pixel7",
+    "routeChecks": 0,
+    "axeChecks": 0,
+    "failures": [],
+    "axe": [],
+    "workflow": [
+      "forced History API failure, reload and cross-tab deep-link"
+    ],
+    "errors": []
+  },
+  {
+    "name": "android-landscape",
+    "routeChecks": 0,
+    "axeChecks": 0,
+    "failures": [],
+    "axe": [],
+    "workflow": [
+      "forced History API failure, reload and cross-tab deep-link"
+    ],
+    "errors": []
+  },
+  {
+    "name": "iphone13",
+    "routeChecks": 0,
+    "axeChecks": 0,
+    "failures": [],
+    "axe": [],
+    "workflow": [
+      "forced History API failure, reload and cross-tab deep-link"
+    ],
+    "errors": []
+  },
+  {
+    "name": "iphone13-landscape",
+    "routeChecks": 0,
+    "axeChecks": 0,
+    "failures": [],
+    "axe": [],
+    "workflow": [
+      "forced History API failure, reload and cross-tab deep-link"
+    ],
+    "errors": []
+  },
+  {
+    "name": "ipad",
+    "routeChecks": 0,
+    "axeChecks": 0,
+    "failures": [],
+    "axe": [],
+    "workflow": [
+      "forced History API failure, reload and cross-tab deep-link"
+    ],
+    "errors": []
+  },
+  {
+    "name": "ipad-landscape",
+    "routeChecks": 0,
+    "axeChecks": 0,
+    "failures": [],
+    "axe": [],
+    "workflow": [
+      "forced History API failure, reload and cross-tab deep-link"
+    ],
+    "errors": []
+  }
+]

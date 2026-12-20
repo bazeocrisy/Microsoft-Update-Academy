@@ -1,0 +1,66 @@
+[
+  {
+    "name": "desktop-chrome",
+    "routeChecks": 236,
+    "axeChecks": 16,
+    "failures": [],
+    "axe": [],
+    "workflow": [
+      "lesson answer empty/wrong/correct, feedback focus",
+      "navigation, glossary search and dismiss",
+      "backup export/import, preserve mastered response, cancel reset",
+      "advanced KQL lab evidence, empty and correct input",
+      "assessment locked before mastery",
+      "eligible capstone and active exam render; certificate and briefing"
+    ],
+    "errors": []
+  },
+  {
+    "name": "desktop-firefox",
+    "routeChecks": 236,
+    "axeChecks": 16,
+    "failures": [],
+    "axe": [],
+    "workflow": [
+      "lesson answer empty/wrong/correct, feedback focus",
+      "navigation, glossary search and dismiss",
+      "backup export/import, preserve mastered response, cancel reset",
+      "advanced KQL lab evidence, empty and correct input",
+      "assessment locked before mastery",
+      "eligible capstone and active exam render; certificate and briefing"
+    ],
+    "errors": []
+  },
+  {
+    "name": "android-pixel7",
+    "routeChecks": 236,
+    "axeChecks": 16,
+    "failures": [],
+    "axe": [],
+    "workflow": [
+      "lesson answer empty/wrong/correct, feedback focus",
+      "navigation, glossary search and dismiss",
+      "backup export/import, preserve mastered response, cancel reset",
+      "advanced KQL lab evidence, empty and correct input",
+      "assessment locked before mastery",
+      "eligible capstone and active exam render; certificate and briefing"
+    ],
+    "errors": []
+  },
+  {
+    "name": "android-landscape",
+    "routeChecks": 236,
+    "axeChecks": 16,
+    "failures": [],
+    "axe": [],
+    "workflow": [
+      "lesson answer empty/wrong/correct, feedback focus",
+      "navigation, glossary search and dismiss",
+      "backup export/import, preserve mastered response, cancel reset",
+      "advanced KQL lab evidence, empty and correct input",
+      "assessment locked before mastery",
+      "eligible capstone and active exam render; certificate and briefing"
+    ],
+    "errors": []
+  }
+]
